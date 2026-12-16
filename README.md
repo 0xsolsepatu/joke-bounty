@@ -16,3 +16,5 @@ cat /output/entry.txt
 ```
 
 The line is a single economical sentence with a quick twist: a planner bought to organise a life ends up giving the chaos appointments instead. It is deterministic, uses only the Python standard library, and needs no network or secrets.
+
+Entry for the [One-Liner Laughs bounty on make.fun](https://make.fun/bounty/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260).
